@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hifz Pro - Abdurrahman Sako</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕌</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app">
+        <header>
+            <div class="logo-container">
+                <div class="glow-orb"></div>
+                <div class="logo-icon">🕌</div>
+            </div>
+            <h1>HIFZ PRO</h1>
+            <p>Abdurrahman Sako</p>
+        </header>
+
+        <main id="juz-container">
+            </main>
+
+        <div id="surah-panel" class="panel">
+            <div class="panel-header">
+                <button onclick="closePanel('surah-panel')" class="btn-back">✕</button>
+                <h2 id="panel-title">Emri i Sures</h2>
+            </div>
+            <div id="pages-list" class="content"></div>
+        </div>
+
+        <div id="reader-panel" class="panel">
+    <div class="panel-header">
+        <button onclick="closePanel('reader-panel')" class="btn-back">✕ Mbylle</button>
+        <div id="page-num-display" style="color:var(--gold); font-weight:bold;"></div>
+    </div>
+    <div id="mushaf-view" style="height: calc(100vh - 80px); background: white;">
+        </div>
+</div>
+    </div>
+
+    <footer><p>&copy; 2026 Abdurrahman Sako</p></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
